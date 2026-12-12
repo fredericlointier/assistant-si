@@ -1,0 +1,260 @@
+[
+  {
+    "id_iws": "N2-121101",
+    "date_creation": "2026-12-11T17:02:00",
+    "statut": "a traiter",
+    "resume": "Anomalie sur l'engagement des dossiers de subventions",
+    "ids_jira_lies": [
+      "N3-1602"
+    ]
+  },
+  {
+    "id_iws": "N2-122902",
+    "date_creation": "2026-12-29T18:09:00",
+    "statut": "en attente livraison",
+    "resume": "Flux ASP en echec (engagement / performance / controle)",
+    "ids_jira_lies": [
+      "N3-1604"
+    ]
+  },
+  {
+    "id_iws": "N2-122503",
+    "date_creation": "2026-12-25T17:58:00",
+    "statut": "en escalade",
+    "resume": "Lenteur a la connexion sur l'application",
+    "ids_jira_lies": [
+      "N3-1605"
+    ]
+  },
+  {
+    "id_iws": "N2-122004",
+    "date_creation": "2026-12-20T09:37:00",
+    "statut": "en test",
+    "resume": "Flux de paiement DJA-25A en echec",
+    "ids_jira_lies": [
+      "N3-1608"
+    ]
+  },
+  {
+    "id_iws": "N2-121505",
+    "date_creation": "2026-12-15T09:22:00",
+    "statut": "en attente livraison",
+    "resume": "Anomalie sur l'engagement des dossiers de subventions",
+    "ids_jira_lies": [
+      "N3-1601"
+    ]
+  },
+  {
+    "id_iws": "N2-120706",
+    "date_creation": "2026-12-07T14:46:00",
+    "statut": "en test",
+    "resume": "Export CSV tronque",
+    "ids_jira_lies": [
+      "N3-1610"
+    ]
+  },
+  {
+    "id_iws": "N2-122607",
+    "date_creation": "2026-12-26T15:17:00",
+    "statut": "a traiter",
+    "resume": "Export CSV tronque",
+    "ids_jira_lies": []
+  },
+  {
+    "id_iws": "N2-120308",
+    "date_creation": "2026-12-03T17:04:00",
+    "statut": "en test",
+    "resume": "Export CSV tronque",
+    "ids_jira_lies": [
+      "N3-1611"
+    ]
+  },
+  {
+    "id_iws": "N2-121509",
+    "date_creation": "2026-12-15T11:26:00",
+    "statut": "en test",
+    "resume": "Documents non transmis au portail",
+    "ids_jira_lies": [
+      "N3-1612"
+    ]
+  },
+  {
+    "id_iws": "N2-122810",
+    "date_creation": "2026-12-28T13:53:00",
+    "statut": "en attente livraison",
+    "resume": "Flux de paiement DJA-25A en echec",
+    "ids_jira_lies": [
+      "N3-1609"
+    ]
+  },
+  {
+    "id_iws": "N2-120311",
+    "date_creation": "2026-12-03T15:27:00",
+    "statut": "en attente livraison",
+    "resume": "Bouton de validation inoperant",
+    "ids_jira_lies": [
+      "N3-1614"
+    ]
+  },
+  {
+    "id_iws": "N2-121412",
+    "date_creation": "2026-12-14T17:21:00",
+    "statut": "en attente livraison",
+    "resume": "Anomalie sur l'engagement des dossiers de subventions",
+    "ids_jira_lies": []
+  },
+  {
+    "id_iws": "N2-123013",
+    "date_creation": "2026-12-30T16:46:00",
+    "statut": "en attente livraison",
+    "resume": "Bouton de validation inoperant",
+    "ids_jira_lies": []
+  },
+  {
+    "id_iws": "N2-121714",
+    "date_creation": "2026-12-17T17:21:00",
+    "statut": "a traiter",
+    "resume": "Lenteur a la connexion sur l'application",
+    "ids_jira_lies": [
+      "N3-1605"
+    ]
+  },
+  {
+    "id_iws": "N2-122515",
+    "date_creation": "2026-12-25T11:22:00",
+    "statut": "a traiter",
+    "resume": "Flux ASP en echec (engagement / performance / controle)",
+    "ids_jira_lies": []
+  },
+  {
+    "id_iws": "N2-122316",
+    "date_creation": "2026-12-23T17:57:00",
+    "statut": "en attente livraison",
+    "resume": "Anomalie sur l'engagement des dossiers de subventions",
+    "ids_jira_lies": [
+      "N3-1601"
+    ]
+  },
+  {
+    "id_iws": "N2-121617",
+    "date_creation": "2026-12-16T12:24:00",
+    "statut": "a traiter",
+    "resume": "Erreur de calcul sur notification d'attribution",
+    "ids_jira_lies": [
+      "N3-1615"
+    ]
+  },
+  {
+    "id_iws": "N2-122218",
+    "date_creation": "2026-12-22T16:15:00",
+    "statut": "en test",
+    "resume": "Lenteur a la connexion sur l'application",
+    "ids_jira_lies": [
+      "N3-1606"
+    ]
+  },
+  {
+    "id_iws": "N2-122219",
+    "date_creation": "2026-12-22T13:05:00",
+    "statut": "en attente livraison",
+    "resume": "Bouton de validation inoperant",
+    "ids_jira_lies": [
+      "N3-1613"
+    ]
+  },
+  {
+    "id_iws": "N2-121420",
+    "date_creation": "2026-12-14T11:48:00",
+    "statut": "en test",
+    "resume": "Bouton de validation inoperant",
+    "ids_jira_lies": [
+      "N3-1614"
+    ]
+  },
+  {
+    "id_iws": "N2-120221",
+    "date_creation": "2026-12-02T11:11:00",
+    "statut": "en attente livraison",
+    "resume": "Flux de paiement DJA-25A en echec",
+    "ids_jira_lies": [
+      "N3-1608"
+    ]
+  },
+  {
+    "id_iws": "N2-121222",
+    "date_creation": "2026-12-12T11:46:00",
+    "statut": "en attente livraison",
+    "resume": "Lenteur a la connexion sur l'application",
+    "ids_jira_lies": [
+      "N3-1607"
+    ]
+  },
+  {
+    "id_iws": "N2-121723",
+    "date_creation": "2026-12-17T16:21:00",
+    "statut": "en attente livraison",
+    "resume": "Lenteur a la connexion sur l'application",
+    "ids_jira_lies": [
+      "N3-1605"
+    ]
+  },
+  {
+    "id_iws": "N2-122724",
+    "date_creation": "2026-12-27T12:50:00",
+    "statut": "en attente livraison",
+    "resume": "Flux de paiement DJA-25A en echec",
+    "ids_jira_lies": [
+      "N3-1608"
+    ]
+  },
+  {
+    "id_iws": "N2-121525",
+    "date_creation": "2026-12-15T16:46:00",
+    "statut": "en attente livraison",
+    "resume": "Anomalie sur l'engagement des dossiers de subventions",
+    "ids_jira_lies": []
+  },
+  {
+    "id_iws": "N2-123126",
+    "date_creation": "2026-12-31T15:23:00",
+    "statut": "en attente livraison",
+    "resume": "Erreur de calcul sur notification d'attribution",
+    "ids_jira_lies": [
+      "N3-1615"
+    ]
+  },
+  {
+    "id_iws": "N2-122127",
+    "date_creation": "2026-12-21T13:27:00",
+    "statut": "en attente livraison",
+    "resume": "Anomalie sur l'engagement des dossiers de subventions",
+    "ids_jira_lies": [
+      "N3-1603"
+    ]
+  },
+  {
+    "id_iws": "N2-120428",
+    "date_creation": "2026-12-04T12:17:00",
+    "statut": "en attente livraison",
+    "resume": "Export CSV tronque",
+    "ids_jira_lies": [
+      "N3-1611"
+    ]
+  },
+  {
+    "id_iws": "N2-121529",
+    "date_creation": "2026-12-15T08:35:00",
+    "statut": "a traiter",
+    "resume": "Erreur de calcul sur notification d'attribution",
+    "ids_jira_lies": [
+      "N3-1615"
+    ]
+  },
+  {
+    "id_iws": "N2-121930",
+    "date_creation": "2026-12-19T17:29:00",
+    "statut": "a traiter",
+    "resume": "Lenteur a la connexion sur l'application",
+    "ids_jira_lies": []
+  }
+]

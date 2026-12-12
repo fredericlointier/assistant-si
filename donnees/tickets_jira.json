@@ -1,0 +1,221 @@
+[
+  {
+    "id_jira": "N3-1601",
+    "id_iws_source": [
+      "N2-121505",
+      "N2-122316"
+    ],
+    "criticite_auto": "P1",
+    "criticite": "P1",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 13,
+    "contexte": "Blocage de l'etape des dossiers de subventions",
+    "statut": "en test",
+    "date_creation": "2026-12-15T13:22:00"
+  },
+  {
+    "id_jira": "N3-1602",
+    "id_iws_source": [
+      "N2-121101"
+    ],
+    "criticite_auto": "P1",
+    "criticite": "P1",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 42,
+    "contexte": "Blocage de l'etape des dossiers de subventions",
+    "statut": "en test",
+    "date_creation": "2026-12-11T19:02:00"
+  },
+  {
+    "id_jira": "N3-1603",
+    "id_iws_source": [
+      "N2-122127"
+    ],
+    "criticite_auto": "P1",
+    "criticite": "P1",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 17,
+    "contexte": "Blocage de l'etape des dossiers de subventions",
+    "statut": "en attente livraison",
+    "date_creation": "2026-12-22T01:27:00"
+  },
+  {
+    "id_jira": "N3-1604",
+    "id_iws_source": [
+      "N2-122902"
+    ],
+    "criticite_auto": "P1",
+    "criticite": "P1",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 61,
+    "contexte": "Autre flux bloque vers ASP",
+    "statut": "en escalade",
+    "date_creation": "2026-12-30T15:09:00"
+  },
+  {
+    "id_jira": "N3-1605",
+    "id_iws_source": [
+      "N2-121723",
+      "N2-122503",
+      "N2-121714"
+    ],
+    "criticite_auto": "P3",
+    "criticite": "P3",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 3,
+    "contexte": "Confort d'utilisation degrade, pas de blocage",
+    "statut": "a traiter",
+    "date_creation": "2026-12-18T16:21:00"
+  },
+  {
+    "id_jira": "N3-1606",
+    "id_iws_source": [
+      "N2-122218"
+    ],
+    "criticite_auto": "P3",
+    "criticite": "P2",
+    "reclassement_manuel": true,
+    "motif_reclassement": "Reclasse par le N2 : gravite sous-estimee a l'origine car plus d'utilisateurs impactes ou blocage d'une fonction importante",
+    "nb_utilisateurs_impactes": 30,
+    "contexte": "Confort d'utilisation degrade, pas de blocage",
+    "statut": "a traiter",
+    "date_creation": "2026-12-23T14:15:00"
+  },
+  {
+    "id_jira": "N3-1607",
+    "id_iws_source": [
+      "N2-121222"
+    ],
+    "criticite_auto": "P3",
+    "criticite": "P3",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 7,
+    "contexte": "Confort d'utilisation degrade, pas de blocage",
+    "statut": "a traiter",
+    "date_creation": "2026-12-13T09:46:00"
+  },
+  {
+    "id_jira": "N3-1608",
+    "id_iws_source": [
+      "N2-122724",
+      "N2-122004",
+      "N2-120221"
+    ],
+    "criticite_auto": "P1",
+    "criticite": "P1",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 10,
+    "contexte": "Paiement bloque : flux vers ASP KO",
+    "statut": "en escalade",
+    "date_creation": "2026-12-02T17:11:00"
+  },
+  {
+    "id_jira": "N3-1609",
+    "id_iws_source": [
+      "N2-122810"
+    ],
+    "criticite_auto": "P1",
+    "criticite": "P1",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 18,
+    "contexte": "Paiement bloque : flux vers ASP KO",
+    "statut": "a traiter",
+    "date_creation": "2026-12-28T23:53:00"
+  },
+  {
+    "id_jira": "N3-1610",
+    "id_iws_source": [
+      "N2-120706"
+    ],
+    "criticite_auto": "P2",
+    "criticite": "P2",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 8,
+    "contexte": "Contournement possible par export PDF",
+    "statut": "en attente livraison",
+    "date_creation": "2026-12-08T03:46:00"
+  },
+  {
+    "id_jira": "N3-1611",
+    "id_iws_source": [
+      "N2-120428",
+      "N2-120308"
+    ],
+    "criticite_auto": "P2",
+    "criticite": "P1",
+    "reclassement_manuel": true,
+    "motif_reclassement": "Reclasse par le N2 : gravite sous-estimee a l'origine car plus d'utilisateurs impactes ou blocage d'une fonction importante",
+    "nb_utilisateurs_impactes": 17,
+    "contexte": "Contournement possible par export PDF",
+    "statut": "en attente livraison",
+    "date_creation": "2026-12-04T04:04:00"
+  },
+  {
+    "id_jira": "N3-1612",
+    "id_iws_source": [
+      "N2-121509"
+    ],
+    "criticite_auto": "P2",
+    "criticite": "P2",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 19,
+    "contexte": "Contournement possible par envoi mail",
+    "statut": "en test",
+    "date_creation": "2026-12-15T16:26:00"
+  },
+  {
+    "id_jira": "N3-1613",
+    "id_iws_source": [
+      "N2-122219"
+    ],
+    "criticite_auto": "P2",
+    "criticite": "P2",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 3,
+    "contexte": "Contournement possible par rechargement de page",
+    "statut": "en test",
+    "date_creation": "2026-12-22T15:05:00"
+  },
+  {
+    "id_jira": "N3-1614",
+    "id_iws_source": [
+      "N2-121420",
+      "N2-120311"
+    ],
+    "criticite_auto": "P2",
+    "criticite": "P2",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 6,
+    "contexte": "Contournement possible par rechargement de page",
+    "statut": "en test",
+    "date_creation": "2026-12-04T10:27:00"
+  },
+  {
+    "id_jira": "N3-1615",
+    "id_iws_source": [
+      "N2-121529",
+      "N2-123126",
+      "N2-121617"
+    ],
+    "criticite_auto": "P1",
+    "criticite": "P1",
+    "reclassement_manuel": false,
+    "motif_reclassement": null,
+    "nb_utilisateurs_impactes": 44,
+    "contexte": "Montant errone sur dossiers en cours",
+    "statut": "en escalade",
+    "date_creation": "2026-12-16T07:35:00"
+  }
+]
